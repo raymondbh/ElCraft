@@ -1,0 +1,26 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "elcraft"
+version = "${file.jarVersion}"
+displayName = "ElCraft"
+authors = ["spiceforgeio"]
+description = '''
+Real-world physics-based electrical grid simulation for Minecraft.
+'''
+
+[[dependencies.elcraft]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.elcraft]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "NONE"
+side = "BOTH"

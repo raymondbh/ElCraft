@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "elcraft",
+  "version": "${version}",
+  "name": "ElCraft",
+  "description": "Real-world physics-based electrical grid simulation for Minecraft.",
+  "authors": [
+    {
+      "name": "spiceforgeio"
+    }
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.elcraft.fabric.ElCraftFabric"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15",
+    "minecraft": "~1.21.1",
+    "java": ">=21"
+  }
+}
